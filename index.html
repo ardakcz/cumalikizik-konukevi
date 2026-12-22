@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cumalıkızık Konukevi | 700 Yıllık Tarihi Köyde Pansiyon</title>
+  <meta name="description" content="UNESCO Dünya Mirası Cumalıkızık'ta Fatma ve Osman Erdem'in 5 odalı tarihi pansiyonu. Köy kahvaltısı dahil odalar ve rehberli köy gezisi.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4f3e'/%3E%3Cpath d='M32 14L12 31h6v19h28V31h6L32 14zm-6 30v-9h12v9H26z' fill='%23faf6f0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stil.css">
+  <style>
+    /* Hafta 9 Grid Ölçütü: repeat(auto-fit, minmax(220px, 1fr)) */
+    .grid-kartlar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+    .grid-kart {
+      background: var(--kart-zemin);
+      border: 1px solid var(--sinir);
+      border-radius: var(--yaricap);
+      overflow: hidden;
+      box-shadow: var(--golge);
+      display: flex;
+      flex-direction: column;
+    }
+    .grid-kart img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .grid-kart-ic {
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      flex: 1;
+    }
+    .grid-kart h3 {
+      font-family: var(--font-baslik);
+      margin: 0;
+      font-size: 1.2rem;
+    }
+    .iletisim-formu {
+      display: grid;
+      gap: 0.9rem;
+      background: var(--kart-zemin);
+      border: 1px solid var(--sinir);
+      border-radius: var(--yaricap);
+      padding: 1.5rem;
+      box-shadow: var(--golge);
+    }
+    .iletisim-formu label {
+      font-weight: 700;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .iletisim-formu input,
+    .iletisim-formu select,
+    .iletisim-formu textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1.5px solid var(--sinir);
+      border-radius: var(--yaricap-kucuk);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--metin);
+      background: var(--zemin);
+    }
+  </style>
+</head>
+<body>
+  <a class="atla-link" href="#ana-icerik">Ana içeriğe geç</a>
+
+  <!-- 1. Bölüm: Üst Bant (header, nav) -->
+  <header class="ust-bant">
+    <div class="kapsayici ust-bant-ic">
+      <a class="marka" href="index.html" aria-label="Cumalıkızık Konukevi Ana Sayfa">
+        <span class="marka-simge" aria-hidden="true">🏡</span>
+        <span>
+          <span class="marka-adi">Cumalıkızık Konukevi</span>
+          <span class="marka-alt">700 Yıllık Tarihi Köyde Pansiyon</span>
+        </span>
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="ana-menu">
+          <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+          <li><a href="odalar.html">Odalar</a></li>
+          <li><a href="#kahvalti-gezi">Kahvaltı &amp; Gezi</a></li>
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. Bölüm: Kahraman (section) -->
+  <section class="sayfa-kahraman" aria-labelledby="ana-baslik">
+    <div class="kapsayici kahraman-ic">
+      <span class="ust-etiket"><span aria-hidden="true">🏛️</span><span>UNESCO Dünya Mirası · Bursa</span></span>
+      <h1 id="ana-baslik">700 Yıllık Osmanlı Köyünde Sıcak Bir Ev</h1>
+      <p class="kahraman-aciklama">
+        Fatma ve Osman Erdem'in restore ettiği beş odalı tarihi konukevinde köy kahvaltısı ve rehberli köy gezisiyle huzurlu bir konaklama.
+      </p>
+      <ul class="olanak-seridi" aria-label="Öne çıkan olanaklar">
+        <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+        <li><span aria-hidden="true">📶</span><span>Ücretsiz Wi-Fi</span></li>
+        <li><span aria-hidden="true">🅿️</span><span>Otopark</span></li>
+        <li><span aria-hidden="true">🚶</span><span>Köy gezisi</span></li>
+      </ul>
+      <div style="margin-top:0.5rem;">
+        <a class="buton" style="width:auto;background:#faf6f0;color:#231f1c;" href="odalar.html">
+          <span aria-hidden="true">🛏️</span><span>Odaları ve Fiyatları İncele</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main id="ana-icerik">
+    <!-- 3. Bölüm: Ürün/Hizmet Kartları (Grid: repeat(auto-fit, minmax(220px, 1fr))) -->
+    <section class="bolum" id="kahvalti-gezi" aria-labelledby="odalar-ozet-baslik">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik" id="odalar-ozet-baslik">Öne Çıkan Odalarımız</h2>
+        <p class="bolum-alt">Tüm odalarımızda Fatma Hanım'ın köy kahvaltısı dahildir. Tüm 5 oda ve detaylar için <a href="odalar.html">Odalar sayfasına</a> geçebilirsiniz.</p>
+
+        <div class="grid-kartlar">
+          <article class="grid-kart">
+            <img src="img/ihlamur-odasi.jpg" alt="Ihlamur Odası: bahçe manzaralı 2 kişilik oda" width="800" height="500">
+            <div class="grid-kart-ic">
+              <h3>Ihlamur Odası</h3>
+              <p class="oda-ozet"><span aria-hidden="true">👥</span> 2 kişi · <span aria-hidden="true">🌿</span> Bahçe manzaralı</p>
+              <strong style="color:var(--ikincil);font-size:1.15rem;">2.200 TL / gece</strong>
+              <a class="buton buton-ana" style="margin-top:auto;" href="odalar.html">Detayları Gör</a>
+            </div>
+          </article>
+
+          <article class="grid-kart">
+            <img src="img/ceviz-odasi.jpg" alt="Ceviz Odası: şömineli 3 kişilik oda" width="800" height="500">
+            <div class="grid-kart-ic">
+              <h3>Ceviz Odası</h3>
+              <p class="oda-ozet"><span aria-hidden="true">👥</span> 3 kişi · <span aria-hidden="true">🔥</span> Şömineli</p>
+              <strong style="color:var(--ikincil);font-size:1.15rem;">2.800 TL / gece</strong>
+              <a class="buton buton-ana" style="margin-top:auto;" href="odalar.html">Detayları Gör</a>
+            </div>
+          </article>
+
+          <article class="grid-kart">
+            <img src="img/kizik-suiti.jpg" alt="Kızık Süiti: iki odalı 4 kişilik aile süiti" width="800" height="500">
+            <div class="grid-kart-ic">
+              <h3>Kızık Süiti</h3>
+              <p class="oda-ozet"><span aria-hidden="true">👥</span> 4 kişi · <span aria-hidden="true">🚪</span> İki oda</p>
+              <strong style="color:var(--ikincil);font-size:1.15rem;">3.600 TL / gece</strong>
+              <a class="buton buton-ana" style="margin-top:auto;" href="odalar.html">Detayları Gör</a>
+            </div>
+          </article>
+
+          <article class="grid-kart">
+            <img src="img/ahududu-odasi.jpg" alt="Ahududu Odası: cumbalı köy manzaralı 2 kişilik oda" width="800" height="500">
+            <div class="grid-kart-ic">
+              <h3>Ahududu Odası</h3>
+              <p class="oda-ozet"><span aria-hidden="true">👥</span> 2 kişi · <span aria-hidden="true">🪟</span> Cumbalı manzara</p>
+              <strong style="color:var(--ikincil);font-size:1.15rem;">2.400 TL / gece</strong>
+              <a class="buton buton-ana" style="margin-top:auto;" href="odalar.html">Detayları Gör</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Bölüm: İçerik + Yan Sütun (main + aside) -->
+    <section class="bolum" id="hakkimizda" aria-labelledby="hakkimizda-baslik">
+      <div class="kapsayici iki-sutun">
+        <div class="ana-sutun">
+          <h2 class="bolum-baslik" id="hakkimizda-baslik">Fatma ve Osman Erdem'in Hikâyesi</h2>
+          <p>
+            Cumalıkızık Konukevi, 700 yıllık Osmanlı köyünde özgün ahşap ve taş mimarisine sadık kalınarak restore edilmiş beş odalı bir aile pansiyonudur.
+          </p>
+          <p>
+            Her sabah <strong>Fatma Hanım'ın</strong> odun ateşinde pişen gözlemeleri ve köy reçelleriyle güne başlar, ardından <strong>Osman Bey'in</strong> rehberliğinde taş sokakları ve köy tarihini keşfedersiniz.
+          </p>
+        </div>
+
+        <aside class="yan-sutun" aria-labelledby="duyuru-baslik">
+          <h2 id="duyuru-baslik">Duyuru ve Saatler</h2>
+          <ul class="bilgi-listesi">
+            <li><span aria-hidden="true">🍳</span><div><strong>Köy Kahvaltısı</strong>Her gün 08:30 – 11:00 (Ücretsiz)</div></li>
+            <li><span aria-hidden="true">🚶</span><div><strong>Köy Gezisi</strong>Her gün 11:30'da avlu kapısından hareket</div></li>
+            <li><span aria-hidden="true">🕒</span><div><strong>Giriş / Çıkış</strong>Giriş 14:00 · Çıkış 11:00</div></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. Bölüm: Alt Bilgi ve Denetlenmiş İletişim Formu (Hafta 12 Denetimi) -->
+    <section class="bolum" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik" id="iletisim-baslik">Rezervasyon ve İletişim Formu</h2>
+        <p class="bolum-alt">Oda müsaitliği sormak için aşağıdaki erişilebilir formu doldurabilirsiniz.</p>
+
+        <form class="iletisim-formu" action="#iletisim" method="get" aria-label="Rezervasyon talebi formu">
+          <div>
+            <label for="ad">Adınız Soyadınız</label>
+            <input id="ad" name="ad" type="text" required autocomplete="name" placeholder="Örn: Selin Kaya">
+          </div>
+          <div>
+            <label for="eposta">E-posta Adresiniz</label>
+            <input id="eposta" name="eposta" type="email" required autocomplete="email" placeholder="ornek@eposta.com">
+          </div>
+          <div>
+            <label for="oda-secim">İlgilendiğiniz Oda</label>
+            <select id="oda-secim" name="oda">
+              <option value="ihlamur">Ihlamur Odası (2 kişi — 2.200 TL)</option>
+              <option value="ahududu">Ahududu Odası (2 kişi — 2.400 TL)</option>
+              <option value="cinar">Çınar Odası (3 kişi — 2.600 TL)</option>
+              <option value="ceviz">Ceviz Odası (3 kişi — 2.800 TL)</option>
+              <option value="kizik">Kızık Süiti (4 kişi — 3.600 TL)</option>
+            </select>
+          </div>
+          <div>
+            <label for="mesaj">Notunuz (Tarih ve Kişi Sayısı)</label>
+            <textarea id="mesaj" name="mesaj" rows="3" required placeholder="Giriş-çıkış tarihlerinizi yazınız..."></textarea>
+          </div>
+          <button type="submit" class="buton buton-ana" style="width:auto;">
+            <span aria-hidden="true">✉️</span><span>Talep Gönder</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <div>
+        <h2>Cumalıkızık Konukevi</h2>
+        <p>Cumalıkızık Mah. 2. Hamam Sok. No: 14, Yıldırım / Bursa</p>
+      </div>
+      <div>
+        <h2>Bağlantılar</h2>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="odalar.html">Odalar ve Fiyatlar</a></li>
+          <li><a href="hafta7-iskelet.html">Hafta 7 Flexbox İskeleti</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="telif">© 2026 Cumalıkızık Konukevi · Takım Leylak (Arda Kaçmaz)</p>
+  </footer>
+</body>
+</html>
