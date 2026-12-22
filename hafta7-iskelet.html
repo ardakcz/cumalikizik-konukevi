@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hafta 7 — 5 Kutuluk Flexbox İskeleti | Cumalıkızık Konukevi</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #faf6f0; color: #231f1c; line-height: 1.5; }
+    .kapsayici { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+    /* 1. Üst bant */
+    header { background: #2f4f3e; color: #fff; }
+    .ust { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; }
+    /* 2. Kahraman */
+    .kahraman { background: #e8dfd1; padding: 2rem 1rem; text-align: center; }
+    /* 3. Kartlar (flex-wrap: wrap ile taşmasız sarmalama) */
+    .kartlar { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+    .kart { flex: 1 1 240px; background: #fff; border: 1px solid #d7cbb9; border-radius: 10px; padding: 1rem; }
+    /* 4. İçerik + yan sütun */
+    .govde { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+    .govde main { flex: 2 1 360px; background: #fff; border: 1px solid #d7cbb9; border-radius: 10px; padding: 1rem; }
+    .govde aside { flex: 1 1 240px; background: #f2eadf; border: 1px solid #d7cbb9; border-radius: 10px; padding: 1rem; }
+    /* 5. Alt bilgi */
+    footer { background: #1f2e26; color: #ebe4d8; padding: 1.25rem 1rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="kapsayici ust">
+      <strong>Cumalıkızık Konukevi</strong>
+      <nav aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="odalar.html">Odalar</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="kahraman">
+    <div class="kapsayici">
+      <h1>700 Yıllık Tarihi Köyde Pansiyon</h1>
+      <p>Fatma ve Osman Erdem · Kahvaltı dahil 🍳 · Ücretsiz Wi-Fi 📶 · Otopark 🅿️</p>
+    </div>
+  </section>
+
+  <div class="kapsayici">
+    <section class="kartlar" aria-label="Oda kartları">
+      <article class="kart">
+        <h2>Ihlamur Odası</h2>
+        <p>2 kişi · bahçe manzaralı · <strong>2.200 TL</strong></p>
+      </article>
+      <article class="kart">
+        <h2>Ceviz Odası</h2>
+        <p>3 kişi · şömineli · <strong>2.800 TL</strong></p>
+      </article>
+      <article class="kart">
+        <h2>Kızık Süiti</h2>
+        <p>4 kişi · iki oda · <strong>3.600 TL</strong></p>
+      </article>
+    </section>
+
+    <div class="govde">
+      <main>
+        <h2>Hakkımızda</h2>
+        <p>Cumalıkızık Konukevi, 700 yıllık Osmanlı köyünde restore edilmiş beş odalı bir pansiyondur. Fatma Hanım köy kahvaltısıyla ünlü; Osman Bey misafirlere köyü gezdiriyor.</p>
+      </main>
+      <aside>
+        <h2>Duyuru &amp; Saatler</h2>
+        <p>Kahvaltı: 08:30 – 11:00<br>Köy Gezisi: 11:30<br>Giriş: 14:00 · Çıkış: 11:00</p>
+      </aside>
+    </div>
+  </div>
+
+  <footer id="iletisim">
+    Cumalıkızık Mah. Yıldırım / Bursa · Hafta 7 Flexbox İskeleti (Arda Kaçmaz)
+  </footer>
+</body>
+</html>
