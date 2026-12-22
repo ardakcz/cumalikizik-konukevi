@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Odalarımız | Cumalıkızık Konukevi — Tarihi Köyde Pansiyon</title>
+  <meta name="description" content="700 yıllık Cumalıkızık köyünde restore edilmiş 5 odalı tarihi konukevi. Oda fotoğrafları, kapasiteleri, gecelik fiyatları ve dahil olan köy kahvaltısı bilgileri.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4f3e'/%3E%3Cpath d='M32 14L12 31h6v19h28V31h6L32 14zm-6 30v-9h12v9H26z' fill='%23faf6f0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <a class="atla-link" href="#ana-icerik">Ana içeriğe geç</a>
+
+  <!-- Üst Bant ve Gezinme Menüsü -->
+  <header class="ust-bant">
+    <div class="kapsayici ust-bant-ic">
+      <a class="marka" href="index.html" aria-label="Cumalıkızık Konukevi Ana Sayfa">
+        <span class="marka-simge" aria-hidden="true">🏡</span>
+        <span>
+          <span class="marka-adi">Cumalıkızık Konukevi</span>
+          <span class="marka-alt">700 Yıllık Tarihi Köyde Pansiyon</span>
+        </span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <ul class="ana-menu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="odalar.html" aria-current="page">Odalar</a></li>
+          <li><a href="kahvalti.html">Kahvaltı</a></li>
+          <li><a href="kesfet.html">Keşfet</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sayfa Başlığı / Kahraman Bölümü -->
+  <section class="sayfa-kahraman" aria-labelledby="sayfa-basligi">
+    <div class="kapsayici kahraman-ic">
+      <span class="ust-etiket">
+        <span aria-hidden="true">🏛️</span>
+        <span>5 Özgün Tarihi Oda · Fatma ve Osman Erdem</span>
+      </span>
+      <h1 id="sayfa-basligi">Odalarımız ve Gecelik Fiyatlar</h1>
+      <p class="kahraman-aciklama">
+        UNESCO Dünya Mirası Cumalıkızık'ta özenle restore edilmiş beş odamızda huzurlu bir konaklama deneyimi.
+        Tüm odalarımızda Fatma Hanım'ın meşhur köy kahvaltısı fiyata dahildir.
+      </p>
+
+      <!-- Ortak Olanaklar: Her simgenin yanında erişilebilir metin -->
+      <ul class="olanak-seridi" aria-label="Tüm odalarda ortak olanaklar">
+        <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+        <li><span aria-hidden="true">📶</span><span>Ücretsiz Wi-Fi</span></li>
+        <li><span aria-hidden="true">🅿️</span><span>Otopark</span></li>
+        <li><span aria-hidden="true">🚶</span><span>Osman Bey ile köy gezisi</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <main id="ana-icerik">
+    <!-- Kişi Sayısına Göre Hızlı Filtre -->
+    <section class="filtre-bolumu" aria-label="Oda kapasitesine göre filtreleme">
+      <div class="kapsayici">
+        <div class="filtre-cubugu">
+          <span class="filtre-baslik">Kişi sayısına göre filtrele:</span>
+          <div class="filtre-butonlari" role="group" aria-label="Kapasite filtreleri">
+            <button type="button" class="filtre-btn aktif" data-filtre="tumu" aria-pressed="true">Tümü (5 Oda)</button>
+            <button type="button" class="filtre-btn" data-filtre="2" aria-pressed="false">2 Kişilik</button>
+            <button type="button" class="filtre-btn" data-filtre="3" aria-pressed="false">3 Kişilik</button>
+            <button type="button" class="filtre-btn" data-filtre="4" aria-pressed="false">4 Kişilik Süit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oda Kartları Bölümü (Flexbox ile Sarmalanmış) -->
+    <section class="bolum" aria-labelledby="oda-listesi-baslik">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik" id="oda-listesi-baslik">Konukevi Odaları</h2>
+        <p class="bolum-alt">
+          Her oda özgün ahşap işçiliği ve doğal dokusuyla farklı bir karakter taşır. Fiyatlar gecelik ve kahvaltı dahildir.
+        </p>
+
+        <div class="oda-listesi">
+          <!-- 1. Oda: Ihlamur Odası -->
+          <article class="oda-karti" data-kapasite="2">
+            <div class="oda-gorsel-kapsayici">
+              <img src="img/ihlamur-odasi.jpg" alt="Ihlamur Odası: ahşap tavanlı, çift kişilik yataklı ve bahçe manzaralı aydınlık oda" width="800" height="500" loading="eager">
+              <span class="oda-etiket">Bahçe Manzaralı</span>
+            </div>
+            <div class="oda-icerik">
+              <div class="oda-ust">
+                <h3 class="oda-adi">Ihlamur Odası</h3>
+                <div class="oda-fiyat">
+                  <span class="fiyat-tutar">2.200 TL</span>
+                  <span class="fiyat-birim">/ gece</span>
+                </div>
+              </div>
+              <p class="oda-ozet">
+                Ihlamur ağaçlarına bakan penceresiyle çiftler ve fotoğrafçılar için sakin, bol ışıklı tarihi oda.
+              </p>
+              <ul class="oda-ozellikler" aria-label="Ihlamur Odası özellikleri">
+                <li><span aria-hidden="true">👥</span><span>2 kişi</span></li>
+                <li><span aria-hidden="true">🌿</span><span>Bahçe manzaralı</span></li>
+                <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+                <li><span aria-hidden="true">📶</span><span>Ücretsiz Wi-Fi</span></li>
+              </ul>
+              <details class="oda-detay">
+                <summary>Oda detaylarını gör</summary>
+                <ul class="oda-detay-liste">
+                  <li><strong>Alan:</strong> 22 m² · 1. Kat</li>
+                  <li><strong>Yatak:</strong> 1 adet geniş çift kişilik yatak</li>
+                  <li><strong>Banyo:</strong> Özel duşakabin, doğal zeytinyağlı sabun ve havlu seti</li>
+                  <li><strong>Olanaklar:</strong> Merkezi ısıtma, çay/kahve ikramı, otopark</li>
+                </ul>
+              </details>
+              <div class="oda-alt">
+                <a class="buton buton-ana" href="iletisim.html?oda=ihlamur#rezervasyon">
+                  <span aria-hidden="true">📅</span>
+                  <span>Rezervasyon İste</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Oda: Ceviz Odası -->
+          <article class="oda-karti" data-kapasite="3">
+            <div class="oda-gorsel-kapsayici">
+              <img src="img/ceviz-odasi.jpg" alt="Ceviz Odası: taş şömineli, ceviz ahşap mobilyalı ve üç kişilik konaklama alanlı oda" width="800" height="500" loading="lazy">
+              <span class="oda-etiket ozel">Şömineli</span>
+            </div>
+            <div class="oda-icerik">
+              <div class="oda-ust">
+                <h3 class="oda-adi">Ceviz Odası</h3>
+                <div class="oda-fiyat">
+                  <span class="fiyat-tutar">2.800 TL</span>
+                  <span class="fiyat-birim">/ gece</span>
+                </div>
+              </div>
+              <p class="oda-ozet">
+                Serin Bursa akşamları için doğal taş şömineli, el işçiliği ceviz mobilyalarla döşenmiş sıcak oda.
+              </p>
+              <ul class="oda-ozellikler" aria-label="Ceviz Odası özellikleri">
+                <li><span aria-hidden="true">👥</span><span>3 kişi</span></li>
+                <li><span aria-hidden="true">🔥</span><span>Şömineli</span></li>
+                <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+                <li><span aria-hidden="true">🅿️</span><span>Otopark</span></li>
+              </ul>
+              <details class="oda-detay">
+                <summary>Oda detaylarını gör</summary>
+                <ul class="oda-detay-liste">
+                  <li><strong>Alan:</strong> 28 m² · 1. Kat</li>
+                  <li><strong>Yatak:</strong> 1 çift kişilik yatak + 1 tek kişilik sedir yatak</li>
+                  <li><strong>Isıtma:</strong> Aktif taş şömine (odun dahil) ve merkezi ısıtma</li>
+                  <li><strong>Olanaklar:</strong> Özel banyo, ücretsiz Wi-Fi, doğal köy kahvaltısı</li>
+                </ul>
+              </details>
+              <div class="oda-alt">
+                <a class="buton buton-ana" href="iletisim.html?oda=ceviz#rezervasyon">
+                  <span aria-hidden="true">📅</span>
+                  <span>Rezervasyon İste</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Oda: Kızık Süiti -->
+          <article class="oda-karti" data-kapasite="4">
+            <div class="oda-gorsel-kapsayici">
+              <img src="img/kizik-suiti.jpg" alt="Kızık Süiti: iki odalı, geleneksel sedirli oturma alanı ve oymalı ahşap tavanlı aile süiti" width="800" height="500" loading="lazy">
+              <span class="oda-etiket ozel">İki Odalı Süit</span>
+            </div>
+            <div class="oda-icerik">
+              <div class="oda-ust">
+                <h3 class="oda-adi">Kızık Süiti</h3>
+                <div class="oda-fiyat">
+                  <span class="fiyat-tutar">3.600 TL</span>
+                  <span class="fiyat-birim">/ gece</span>
+                </div>
+              </div>
+              <p class="oda-ozet">
+                Aileler ve arkadaş grupları için ayrı yatak odası ve geleneksel sedirli oturma odasına sahip en geniş süitimiz.
+              </p>
+              <ul class="oda-ozellikler" aria-label="Kızık Süiti özellikleri">
+                <li><span aria-hidden="true">👥</span><span>4 kişi</span></li>
+                <li><span aria-hidden="true">🚪</span><span>İki oda</span></li>
+                <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+                <li><span aria-hidden="true">📶</span><span>Ücretsiz Wi-Fi</span></li>
+              </ul>
+              <details class="oda-detay">
+                <summary>Oda detaylarını gör</summary>
+                <ul class="oda-detay-liste">
+                  <li><strong>Alan:</strong> 42 m² · 2. Kat (Üst Konak)</li>
+                  <li><strong>Yatak:</strong> 1 çift kişilik yatak + oturma odasında 2 tek kişilik yatak</li>
+                  <li><strong>Manzara:</strong> Tarihi köy sokakları ve Uludağ etekleri</li>
+                  <li><strong>Olanaklar:</strong> Geniş özel banyo, oturma köşesi, ücretsiz otopark</li>
+                </ul>
+              </details>
+              <div class="oda-alt">
+                <a class="buton buton-ana" href="iletisim.html?oda=kizik-suiti#rezervasyon">
+                  <span aria-hidden="true">📅</span>
+                  <span>Rezervasyon İste</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Oda: Ahududu Odası -->
+          <article class="oda-karti" data-kapasite="2">
+            <div class="oda-gorsel-kapsayici">
+              <img src="img/ahududu-odasi.jpg" alt="Ahududu Odası: tarihi Cumalıkızık sokağına bakan ahşap cumbalı iki kişilik oda" width="800" height="500" loading="lazy">
+              <span class="oda-etiket">Cumbalı Köy Manzarası</span>
+            </div>
+            <div class="oda-icerik">
+              <div class="oda-ust">
+                <h3 class="oda-adi">Ahududu Odası</h3>
+                <div class="oda-fiyat">
+                  <span class="fiyat-tutar">2.400 TL</span>
+                  <span class="fiyat-birim">/ gece</span>
+                </div>
+              </div>
+              <p class="oda-ozet">
+                Köyün meşhur ahududularından ilham alan, taş sokak manzaralı cumbalı ve sıcak atmosferli çift kişilik oda.
+              </p>
+              <ul class="oda-ozellikler" aria-label="Ahududu Odası özellikleri">
+                <li><span aria-hidden="true">👥</span><span>2 kişi</span></li>
+                <li><span aria-hidden="true">🪟</span><span>Cumbalı manzara</span></li>
+                <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+                <li><span aria-hidden="true">📶</span><span>Ücretsiz Wi-Fi</span></li>
+              </ul>
+              <details class="oda-detay">
+                <summary>Oda detaylarını gör</summary>
+                <ul class="oda-detay-liste">
+                  <li><strong>Alan:</strong> 24 m² · 2. Kat</li>
+                  <li><strong>Yatak:</strong> 1 adet çift kişilik yatak</li>
+                  <li><strong>Öne Çıkan:</strong> Cumba pencere önünde okuma ve kahve köşesi</li>
+                  <li><strong>Olanaklar:</strong> Özel banyo, merkezi ısıtma, ücretsiz otopark</li>
+                </ul>
+              </details>
+              <div class="oda-alt">
+                <a class="buton buton-ana" href="iletisim.html?oda=ahududu#rezervasyon">
+                  <span aria-hidden="true">📅</span>
+                  <span>Rezervasyon İste</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Oda: Çınar Odası -->
+          <article class="oda-karti" data-kapasite="3">
+            <div class="oda-gorsel-kapsayici">
+              <img src="img/cinar-odasi.jpg" alt="Çınar Odası: taş avluya bakan ahşap panjurlu ve el dokuması kilimli üç kişilik oda" width="800" height="500" loading="lazy">
+              <span class="oda-etiket">Avlu Manzaralı</span>
+            </div>
+            <div class="oda-icerik">
+              <div class="oda-ust">
+                <h3 class="oda-adi">Çınar Odası</h3>
+                <div class="oda-fiyat">
+                  <span class="fiyat-tutar">2.600 TL</span>
+                  <span class="fiyat-birim">/ gece</span>
+                </div>
+              </div>
+              <p class="oda-ozet">
+                Taş avluya ve çınar ağacına bakan, sabah kahvesini sessizlik içinde yudumlamak isteyenler için ferah oda.
+              </p>
+              <ul class="oda-ozellikler" aria-label="Çınar Odası özellikleri">
+                <li><span aria-hidden="true">👥</span><span>3 kişi</span></li>
+                <li><span aria-hidden="true">🌳</span><span>Avlu manzaralı</span></li>
+                <li><span aria-hidden="true">🍳</span><span>Kahvaltı dahil</span></li>
+                <li><span aria-hidden="true">🅿️</span><span>Otopark</span></li>
+              </ul>
+              <details class="oda-detay">
+                <summary>Oda detaylarını gör</summary>
+                <ul class="oda-detay-liste">
+                  <li><strong>Alan:</strong> 27 m² · Zemin Üstü Avlu Katı</li>
+                  <li><strong>Yatak:</strong> 1 çift kişilik yatak + 1 tek kişilik yatak</li>
+                  <li><strong>Erişim:</strong> Az basamaklı, kolay ulaşılabilir konum</li>
+                  <li><strong>Olanaklar:</strong> Özel banyo, ücretsiz Wi-Fi, köy kahvaltısı dahil</li>
+                </ul>
+              </details>
+              <div class="oda-alt">
+                <a class="buton buton-ana" href="iletisim.html?oda=cinar#rezervasyon">
+                  <span aria-hidden="true">📅</span>
+                  <span>Rezervasyon İste</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Karşılaştırma Tablosu + Konaklama Bilgileri (İçerik + Yan Sütun) -->
+    <section class="bolum" aria-labelledby="karsilastirma-baslik">
+      <div class="kapsayici iki-sutun">
+        <div class="ana-sutun">
+          <h2 class="bolum-baslik" id="karsilastirma-baslik">Oda Karşılaştırma Tablosu</h2>
+          <p class="bolum-alt">Tüm odalarımızın kapasite, alan, öne çıkan özellik ve gecelik fiyatlarını tek bakışta inceleyin.</p>
+
+          <div class="tablo-kapsayici">
+            <table class="karsilastirma-tablosu">
+              <caption>Cumalıkızık Konukevi 5 Oda Karşılaştırması (Kahvaltı Dahil)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Oda Adı</th>
+                  <th scope="col">Kapasite</th>
+                  <th scope="col">Alan</th>
+                  <th scope="col">Öne Çıkan Özellik</th>
+                  <th scope="col">Gecelik Fiyat</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Ihlamur Odası</th>
+                  <td>2 kişi</td>
+                  <td>22 m²</td>
+                  <td>Bahçe manzaralı</td>
+                  <td><strong>2.200 TL</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Ahududu Odası</th>
+                  <td>2 kişi</td>
+                  <td>24 m²</td>
+                  <td>Cumbalı köy manzarası</td>
+                  <td><strong>2.400 TL</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Çınar Odası</th>
+                  <td>3 kişi</td>
+                  <td>27 m²</td>
+                  <td>Avlu manzaralı</td>
+                  <td><strong>2.600 TL</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Ceviz Odası</th>
+                  <td>3 kişi</td>
+                  <td>28 m²</td>
+                  <td>Doğal taş şömineli</td>
+                  <td><strong>2.800 TL</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Kızık Süiti</th>
+                  <td>4 kişi</td>
+                  <td>42 m²</td>
+                  <td>İki oda + sedirli salon</td>
+                  <td><strong>3.600 TL</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="yan-sutun" aria-labelledby="konaklama-bilgi-baslik">
+          <h2 id="konaklama-bilgi-baslik">Konaklama Bilgileri</h2>
+          <ul class="bilgi-listesi">
+            <li>
+              <span aria-hidden="true">🕒</span>
+              <div>
+                <strong>Giriş / Çıkış Saatleri</strong>
+                Giriş: 14:00 · Çıkış: 11:00
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">🍳</span>
+              <div>
+                <strong>Köy Kahvaltısı (08:30 – 11:00)</strong>
+                Fatma Hanım'ın ev yapımı reçelleri, gözleme ve köy ürünleri tüm odalarda ücretsizdir.
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">🚶</span>
+              <div>
+                <strong>Ücretsiz Köy Gezisi</strong>
+                Osman Bey her sabah 11:30'da misafirlerimize 700 yıllık sokakları gezdirir.
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">🅿️</span>
+              <div>
+                <strong>Otopark ve Ulaşım</strong>
+                Köy girişinde misafirlerimize özel ücretsiz otopark alanı mevcuttur.
+              </div>
+            </li>
+          </ul>
+          <p class="yan-not">
+            <strong>Yabancı misafirlerimiz için:</strong> İngilizce karşılama ve görsel köy haritası resepsiyonda ücretsiz verilir.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Misafir Yorumları -->
+    <section class="bolum" aria-labelledby="yorumlar-baslik">
+      <div class="kapsayici">
+        <h2 class="bolum-baslik" id="yorumlar-baslik">Misafir Yorumları</h2>
+        <p class="bolum-alt">Odalarımızda konaklayan yerli ve yabancı misafirlerimizin deneyimleri.</p>
+
+        <div class="yorum-listesi">
+          <blockquote class="yorum-karti">
+            <div class="yorum-yildiz" aria-label="5 üzerinden 5 yıldız">★★★★★ (5/5)</div>
+            <p class="yorum-metin">
+              "Ihlamur Odası tertemizdi ve sabah bahçeye açılan pencereden gelen kuş sesleriyle uyandık. Fatma Hanım'ın kahvaltısı unutulmaz!"
+            </p>
+            <footer class="yorum-yazar">— Selin &amp; Mert K., İstanbul</footer>
+          </blockquote>
+
+          <blockquote class="yorum-karti">
+            <div class="yorum-yildiz" aria-label="5 üzerinden 5 yıldız">★★★★★ (5/5)</div>
+            <p class="yorum-metin">
+              "Authentic 700-year-old Ottoman house! Ceviz Odası with the fireplace was so cozy, and Osman Bey's village walk made our trip special."
+            </p>
+            <footer class="yorum-yazar">— Clara &amp; Jonas M., Almanya</footer>
+          </blockquote>
+
+          <blockquote class="yorum-karti">
+            <div class="yorum-yildiz" aria-label="5 üzerinden 5 yıldız">★★★★★ (5/5)</div>
+            <p class="yorum-metin">
+              "Dört kişilik ailemizle Kızık Süiti'nde kaldık. İki ayrı oda olması çok rahattı, fotoğraf çekmek için harika bir konumda."
+            </p>
+            <footer class="yorum-yazar">— Hakan D., Ankara</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <div>
+        <h2>Cumalıkızık Konukevi</h2>
+        <p>Fatma ve Osman Erdem · Tarihi Osmanlı Köyü Pansiyonu</p>
+        <p>Cumalıkızık Mah. 2. Hamam Sok. No: 14, Yıldırım / Bursa</p>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="odalar.html">Odalar ve Fiyatlar</a></li>
+          <li><a href="kahvalti.html">Köy Kahvaltısı</a></li>
+          <li><a href="kesfet.html">Cumalıkızık'ı Keşfet</a></li>
+          <li><a href="iletisim.html">İletişim ve Rezervasyon</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hızlı İletişim</h2>
+        <p>Telefon: <a href="tel:+902243720000">+90 (224) 372 00 00</a></p>
+        <p>E-posta: <a href="mailto:bilgi@cumalikizikkonukevi.example">bilgi@cumalikizikkonukevi.example</a></p>
+      </div>
+    </div>
+    <p class="telif">© 2026 Cumalıkızık Konukevi · Takım Leylak (Odalar Tasarımı: Arda Kaçmaz)</p>
+  </footer>
+
+  <!-- Hafif Kapasite Filtresi (Erişilebilir aria-pressed destekli) -->
+  <script>
+    (function () {
+      const butonlar = document.querySelectorAll('.filtre-btn');
+      const kartlar = document.querySelectorAll('.oda-karti');
+
+      butonlar.forEach(function (buton) {
+        buton.addEventListener('click', function () {
+          const secim = buton.getAttribute('data-filtre');
+
+          butonlar.forEach(function (b) {
+            const aktifMi = b === buton;
+            b.classList.toggle('aktif', aktifMi);
+            b.setAttribute('aria-pressed', String(aktifMi));
+          });
+
+          kartlar.forEach(function (kart) {
+            const kapasite = kart.getAttribute('data-kapasite');
+            const goster = secim === 'tumu' || kapasite === secim;
+            kart.classList.toggle('gizli', !goster);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
